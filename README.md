@@ -5,7 +5,7 @@
 > Prototype only. This is not an official CDA or government system. Nothing is sent to any authority.
 
 ## Problem
-(Paste your 3-sentence problem statement here.)
+Many residents face waste and sanitation problems but struggle to write clear and formal complaints. They may not know how to describe the issue, communicate its urgency, or identify the appropriate next step. CleanReport uses AI to classify these problems, assess their urgency, and generate structured complaint drafts.
 
 ## Target users
 Residents who want to report waste or sanitation problems but don't know how to write a clear, formal complaint.
